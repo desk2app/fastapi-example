@@ -6,7 +6,7 @@ Send iPhone push notifications that open the right page, and ask for Face ID app
 
 Full guide: **[Send iPhone push notifications with FastAPI](https://desk2app.com/docs/send-with-fastapi)**
 
-**Before you start:** create a free account at [desk2app.digeo.nl](https://desk2app.digeo.nl/signup), add your app's https URL as a portal, verify the domain and create a server key. Install [desk2app](https://apps.apple.com/app/desk2app/id6843775882) on your iPhone.
+**Before you start:** create a free account at [desk2app.com](https://desk2app.com/signup), add your app's https URL as a portal, verify the domain and create a server key. Install [desk2app](https://apps.apple.com/app/desk2app/id6843775882) on your iPhone.
 
 ## Run it
 
@@ -42,12 +42,18 @@ curl -X POST localhost:8000/quotes/Q-2041/send
 - The API key is a server secret. Never put it in frontend code or commit it.
 - `userId` is your own user id. Use the same id for the pairing link and for notifications.
 - `deepLink` must be a path on your verified domain.
-- Set the webhook URL in your [dashboard](https://desk2app.digeo.nl/dashboard) under **Approval webhook** and store the secret as `DESK2APP_WEBHOOK_SECRET`. Without a webhook, read the decision with `GET /v1/approvals/<id>`.
+- Set the webhook URL in your [dashboard](https://desk2app.com/dashboard) under **Approval webhook** and store the secret as `DESK2APP_WEBHOOK_SECRET`. Without a webhook, read the decision with `GET /v1/approvals/<id>`.
+
+## Questions people ask
+
+- [Human-in-the-loop approval for LangGraph](https://desk2app.com/answers/langgraph-human-in-the-loop-phone)
+- [Stop an AI agent from sending email without approval](https://desk2app.com/answers/stop-ai-agent-sending-emails-without-approval)
+- [Approve an AI agent's actions from your phone](https://desk2app.com/answers/approve-ai-agent-actions-from-phone)
 
 ## Links
 
 - Step-by-step guide: https://desk2app.com/docs/send-with-fastapi
 - Other frameworks: [Next.js](https://desk2app.com/docs/send-with-nextjs) · [Express](https://desk2app.com/docs/send-with-express) · [FastAPI](https://desk2app.com/docs/send-with-fastapi)
-- [Quickstart](https://desk2app.com/docs/quickstart) · [MCP server](https://desk2app.com/docs/mcp) · [API reference](https://desk2app.digeo.nl/openapi.json)
+- [Quickstart](https://desk2app.com/docs/quickstart) · [MCP server](https://desk2app.com/docs/mcp) · [API reference](https://desk2app.com/openapi.json)
 
 MIT licensed. desk2app is made by [DIGEO](https://desk2app.com/about).
